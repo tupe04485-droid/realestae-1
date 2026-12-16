@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="mr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Property Deal Passport - verified property listings for Shirdi, Rahata and Shrirampur.">
+  <title>Property Deal Passport</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">P</span><span>Property <b>Deal Passport</b><small>TRUST EVERY PROPERTY DEAL</small></span></a>
+    <nav><a href="#listings" data-i18n="navListings">मालमत्ता</a><a href="#how" data-i18n="navHow">कसे काम करते?</a><a href="#about" data-i18n="navAbout">आमच्याबद्दल</a></nav>
+    <div class="actions"><select id="language" aria-label="Choose language"><option value="mr">मराठी</option><option value="hi">हिन्दी</option><option value="en">English</option></select><button class="btn btn-dark" id="addTop" data-i18n="addProperty">+ मालमत्ता जोडा</button></div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow" data-i18n="eyebrow">शिर्डी • राहाता • श्रीरामपूर</span>
+        <h1 data-i18n="heroTitle">मालमत्ता व्यवहारात<br><em>विश्वासाची नवी ओळख.</em></h1>
+        <p data-i18n="heroText">मालमत्तेची माहिती, मालकाची संमती आणि व्यवहाराचा इतिहास — एकाच डिजिटल पासपोर्टमध्ये.</p>
+        <div class="hero-buttons"><a class="btn btn-light" href="#listings" data-i18n="explore">मालमत्ता शोधा</a><button class="btn btn-outline" id="addHero" data-i18n="listProperty">मालमत्ता लिस्ट करा</button></div>
+        <div class="hero-note"><span class="dot"></span><span data-i18n="heroNote">स्थानिक मालमत्ता व्यवहारांसाठी तयार केलेले व्यासपीठ</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="passport-card">
+          <div class="passport-head"><span>PROPERTY PASSPORT</span><span class="stamp">PDP</span></div>
+          <div class="passport-photo"><div class="building">⌂</div><span>PROPERTY PROFILE</span></div>
+          <div class="passport-id">PASSPORT ID <b>PDP-DEMO-0001</b></div>
+          <div class="passport-lines"><i></i><i></i><i></i></div>
+          <div class="passport-foot"><span>OWNER CONSENT</span><b>● DEMO</b></div>
+        </div>
+        <div class="float-tag">✓ <span data-i18n="trustTag">माहिती व्यवस्थित नोंदवा</span></div>
+      </div>
+    </section>
+
+    <section class="search-wrap" id="listings">
+      <div class="section-heading"><div><span class="eyebrow" data-i18n="findEyebrow">तुमची पुढची मालमत्ता</span><h2 data-i18n="findTitle">योग्य मालमत्ता शोधा</h2></div><span class="result-count" id="resultCount">0 properties</span></div>
+      <div class="filters">
+        <input id="search" type="search" placeholder="शहर, परिसर किंवा मालमत्तेचे नाव शोधा">
+        <select id="city"><option value="">सर्व ठिकाणे</option><option>Shirdi</option><option>Rahata</option><option>Shrirampur</option></select>
+        <select id="type"><option value="">सर्व प्रकार</option><option>Residential</option><option>Commercial</option><option>Agricultural</option><option>Plot</option><option>Other</option></select>
+        <select id="purpose"><option value="">खरेदी / भाडे</option><option>Sale</option><option>Rent</option></select>
+      </div>
+      <div class="listing-grid" id="listingGrid"></div>
+      <div class="empty hidden" id="empty"><div>⌕</div><h3 data-i18n="noResults">मालमत्ता सापडली नाही</h3><p data-i18n="noResultsText">फिल्टर बदला किंवा पहिली मालमत्ता जोडा.</p></div>
+    </section>
+
+    <section class="how" id="how"><span class="eyebrow" data-i18n="howEyebrow">सोपे • स्पष्ट • व्यवस्थित</span><h2 data-i18n="howTitle">Property Deal Passport कसे काम करते?</h2>
+      <div class="steps">
+        <article><span>01</span><h3 data-i18n="step1Title">मालमत्ता नोंदवा</h3><p data-i18n="step1Text">मालमत्तेचा प्रकार, ठिकाण, किंमत आणि फोटो जोडा.</p></article>
+        <article><span>02</span><h3 data-i18n="step2Title">माहितीची नोंद ठेवा</h3><p data-i18n="step2Text">मालकाची संमती आणि उपलब्ध कागदपत्रांची स्थिती नोंदवा.</p></article>
+        <article><span>03</span><h3 data-i18n="step3Title">चौकशी व भेट</h3><p data-i18n="step3Text">इच्छुक ग्राहक चौकशी किंवा साइट व्हिजिटची विनंती करू शकतात.</p></article>
+      </div>
+    </section>
+    <section class="disclaimer" id="about"><b data-i18n="disclaimerTitle">महत्त्वाची सूचना</b><p data-i18n="disclaimer">या डेमो वेबसाइटवरील लिस्टिंग आणि Passport ID हे नमुना डेटा आहेत. वेबसाइटवरील माहिती ही मालकी हक्क, टायटल किंवा कायदेशीर पडताळणीचा पुरावा नाही. व्यवहारापूर्वी स्वतंत्र वकील आणि अधिकृत नोंदींद्वारे तपासणी करा.</p></section>
+  </main>
+  <footer><span>© 2026 Property Deal Passport</span><span>Shirdi · Rahata · Shrirampur</span></footer>
+
+  <dialog id="propertyDialog">
+    <form id="propertyForm" method="dialog">
+      <div class="dialog-head"><div><span class="eyebrow" data-i18n="formEyebrow">नवीन लिस्टिंग</span><h2 data-i18n="formTitle">मालमत्ता जोडा</h2></div><button type="button" class="close" id="closeDialog">×</button></div>
+      <label><span data-i18n="fieldTitle">मालमत्तेचे नाव</span><input name="title" required maxlength="70" placeholder="उदा. Main road shop"></label>
+      <div class="form-row"><label><span data-i18n="fieldCity">शहर</span><select name="city" required><option value="">निवडा</option><option>Shirdi</option><option>Rahata</option><option>Shrirampur</option></select></label>
+      <label><span data-i18n="fieldType">मालमत्तेचा प्रकार</span><select name="type" required><option>Residential</option><option>Commercial</option><option>Agricultural</option><option>Plot</option><option>Other</option></select></label></div>
+      <div class="form-row"><label><span data-i18n="fieldPurpose">व्यवहार</span><select name="purpose"><option>Sale</option><option>Rent</option></select></label><label><span data-i18n="fieldPrice">किंमत (₹)</span><input name="price" type="number" min="1" required placeholder="उदा. 2500000"></label></div>
+      <label><span data-i18n="fieldArea">क्षेत्रफळ / तपशील</span><input name="area" placeholder="उदा. 1000 sq.ft."></label>
+      <label><span data-i18n="fieldContact">संपर्क क्रमांक</span><input name="contact" type="tel" pattern="[0-9+ -]{10,15}" required placeholder="मोबाईल नंबर"></label>
+      <label><span data-i18n="fieldDescription">अधिक माहिती</span><textarea name="description" rows="3" maxlength="400" placeholder="मालमत्तेबद्दल थोडक्यात माहिती"></textarea></label>
+      <label class="consent"><input type="checkbox" name="consent" required><span data-i18n="consentText">मी खात्री देतो की मला ही मालमत्ता लिस्ट करण्याची परवानगी आहे.</span></label>
+      <p class="form-warning" data-i18n="formWarning">डेमो: माहिती फक्त या ब्राउझरमध्ये सेव्ह होते. सार्वजनिक/कायमस्वरूपी डेटाबेस नाही.</p>
+      <button class="btn btn-dark full" type="submit" data-i18n="saveListing">लिस्टिंग सेव्ह करा</button>
+    </form>
+  </dialog>
+  <dialog id="enquiryDialog"><form id="enquiryForm" method="dialog"><div class="dialog-head"><h2 data-i18n="enquiryTitle">चौकशी पाठवा</h2><button type="button" class="close" id="closeEnquiry">×</button></div><input type="hidden" name="listing"><label><span data-i18n="yourName">तुमचे नाव</span><input name="name" required></label><label><span data-i18n="yourPhone">मोबाईल नंबर</span><input name="phone" type="tel" required></label><label><span data-i18n="message">संदेश</span><textarea name="message" rows="3"></textarea></label><p class="form-warning" data-i18n="enquiryWarning">डेमोमध्ये चौकशी तुमच्या स्क्रीनवरच दाखवली जाईल; विक्रेत्याला पाठवली जाणार नाही.</p><button class="btn btn-dark full" type="submit" data-i18n="sendEnquiry">चौकशी तयार करा</button></form></dialog>
+  <script src="script.js"></script>
+</body>
+</html>
